@@ -1,0 +1,72 @@
+body {
+    background: linear-gradient(135deg, #04060d, #0c1224, #1b1436, #2b1040);
+    font-family: "Google Sans", sans-serif;
+    color: white;
+}
+
+
+.sidebar {
+    min-height: 100vh;
+    background: #320553;
+    padding: 20px;
+}
+
+.sidebar img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #210a33;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #7a09d6;
+}
+
+.logout {
+    background: #b00000;
+}
+
+
+.content {
+    padding: 30px;
+}
+
+.notification-box {
+    background: #320553;
+    padding: 60px 40px;
+    border-radius: 20px;
+    max-width: 500px;
+    margin-top: 80px;
+}
+
+.notification-box i {
+    font-size: 60px;
+    color: #c084fc;
+    margin-bottom: 20px;
+}
+
+
+.notification-item {
+    background: #320553;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.notification-item i {
+    font-size: 30px;
+    color: #ff4d4d;
+}

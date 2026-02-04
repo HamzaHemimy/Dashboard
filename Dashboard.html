@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    
+    <link rel="stylesheet" href="Dashboard-style.css">
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        
+        <aside class="col-lg-2 col-md-3 sidebar">
+            <div class="profile text-center mb-4">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTdZViE66j-NjGxox1Yz2JCNB7cP_byawE3w&s">
+                <h5 class="mt-2">User</h5>
+            </div>
+
+            <a class="active" href="#"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+            <a href="Notifications.html"><i class="fa-solid fa-bell"></i> Notifications</a>
+            <a href="#"><i class="fa-solid fa-video"></i> Cams</a>
+            <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+            <a class="logout" href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+        </aside>
+
+        
+        <main class="col-lg-10 col-md-9 content">
+            
+            <div class="row g-3 mb-4">
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <i class="fa-solid fa-users"></i>
+                        <h6>Classes</h6>
+                        <span>1</span>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <i class="fa-solid fa-video"></i>
+                        <h6>Cams</h6>
+                        <span>1</span>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h6>Charts</h6>
+                        <span>1</span>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="table-responsive">
+                <table class="table table-dark table-hover text-center align-middle">
+                    <thead>
+                        <tr>
+                            <th>Students</th>
+                            <th>Teachers</th>
+                            <th>Moderators</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>5</td><td>10</td><td>10</td></tr>
+                        <tr><td>5</td><td>10</td><td>10</td></tr>
+                        <tr><td>5</td><td>10</td><td>10</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+</div>
+</body>
+</html>
